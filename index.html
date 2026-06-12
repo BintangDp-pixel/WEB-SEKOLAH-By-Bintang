@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Web - Login SMAN 6 Bandung</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #ffffff;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .wrapper {
+            width: 100%;
+            max-width: 1100px;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .banner {
+            background: linear-gradient(160deg, #0f6333, #1c9c54);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 40px;
+            border-radius: 4px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .banner-left img {
+            height: 90px;
+            width: auto;
+        }
+
+        .banner-center {
+            text-align: center;
+            flex-grow: 1;
+            }
+
+        .banner-center h1 {
+            font-size: 24px;
+            margin: 0 0 8px 0;
+            letter-spacing: 1px;
+        }
+
+        .banner-center h3 {
+            font-size: 18px;
+            margin: 0;
+            font-weight: normal;
+            letter-spacing: 0.5px;
+        }
+
+        .banner-right img {
+            height: 90px;
+            width: 100px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .greeting {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 22px;
+            font-weight: bold;
+            color: #000000;
+        }
+
+        .running-text {
+            background-color: #f0f0f0;
+            color: #0f6333;
+            padding: 8px;
+            margin-top: 10px;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        .navigation {
+            text-align: center;
+            margin: 20px 0;
+            font-size: 16px;
+        }
+
+        .navigation a {
+            color: #0000ff;
+            text-decoration: underline;
+            font-weight: bold;
+            padding: 0 5px;
+        }
+
+        .navigation a:hover {
+            color: #0000aa;
+        }
+
+        .login-container {
+            text-align: center;
+            margin: 30px auto;
+            max-width: 350px;
+        }
+
+        .login-logo {
+            width: 300px;
+            height: auto;
+            margin-bottom: 15px;
+        }
+
+        .login-title {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #000000;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 15px;
+            margin-bottom: 5px;
+            color: #000000;
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="password"] {
+            width: 80%;
+            padding: 6px 10px;
+            border: 1px solid #999999;
+            border-radius: 3px;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .btn-submit {
+            background-color: #e1e1e1;
+            color: #000000;
+            border: 1px solid #767676;
+            padding: 4px 20px;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 3px;
+            margin-top: 5px;
+        }
+
+        .btn-submit:hover {
+            background-color: #d0d0d0;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 14px;
+            color: #333333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        
+        <div class="banner">
+            <div class="banner-left">
+                <img src="logo.PNG">
+            </div>
+            <div class="banner-center">
+                <h1>SMA NEGERI 6 KOTA BANDUNG</h1>
+                <h3>MATA PELAJARAN INFORMATIKA</h3>
+            </div>
+            <div class="banner-right">
+                <img src="pc.PNG">
+            </div>
+        </div>
+
+        <div class="greeting">
+            SELAMAT DATANG DI SMA NEGERI 6 KOTA BANDUNG
+        </div>
+
+        <marquee class="running-text" behavior="scroll" direction="left">
+            Selamat Datang di Portal Informatika SMAN 6 Kota Bandung - Silahkan Login menggunakan akun siswa Anda untuk mengakses tugas materi web design.
+        </marquee>
+
+        <div class="navigation">
+            <a href="#">BERANDA</a> | 
+            <a href="#">PROFILE</a> | 
+            <a href="#">GALERY</a> | 
+            <a href="#">KONTAK</a>
+        </div>
+
+        <div class="login-container">
+            <img src="logo.PNG">
+            
+            <div class="login-title">SILAHKAN LOGIN</div>
+            
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="username">Username :</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password :</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                
+                <button type="submit" class="btn-submit">MASUK</button>
+            </form>
+        </div>
+
+        <div class="footer">
+            @Copyright By. SMAN6Bdg 2026
+        </div>
+
+    </div>
+
+</body>
+</html>
